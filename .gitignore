@@ -1,0 +1,15 @@
+node_modules/
+bin/
+obj/
+.DS_Store
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+!*.tfvars.example
+tfplan*
+*accessKeys.csv
+*.pem
+infra/terraform/modules/*/build/

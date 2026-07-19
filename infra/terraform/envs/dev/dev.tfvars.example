@@ -1,0 +1,29 @@
+aws_region         = "us-east-1"
+availability_zones = ["us-east-1a", "us-east-1b"]
+
+vpc_cidr                  = "10.30.0.0/16"
+public_subnet_cidrs       = ["10.30.0.0/24", "10.30.1.0/24"]
+private_app_subnet_cidrs  = ["10.30.10.0/24", "10.30.11.0/24"]
+private_data_subnet_cidrs = ["10.30.20.0/24", "10.30.21.0/24"]
+
+domain_name     = "topjob.id.vn"
+route53_zone_id = "Z001215534TG6WOOKP0BR"
+
+frontend_acm_certificate_arn = "arn:aws:acm:us-east-1:529715002875:certificate/7c2a556d-8981-4e72-a70c-bb4945904875"
+
+backend_artifact_bucket         = "sportfields-deployments-dev-529715002875-use1"
+backend_artifact_key            = "backend/releases/latest.tar.gz"
+backend_env_ssm_parameter_name  = "/sportfields/dev/backend/env"
+
+db_username = "sportfields_admin"
+db_password = "replace-me"
+
+root_volume_size                  = 20
+alb_deletion_protection           = false
+force_destroy_buckets             = false
+force_destroy_audit_bucket        = false
+backup_noncurrent_version_expiration_days = 30
+
+tags = {
+  Owner = "sportfields-team"
+}
